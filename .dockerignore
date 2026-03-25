@@ -1,0 +1,16 @@
+.env
+.git
+.atl
+.cursor
+.opencode
+.pytest_cache
+__pycache__
+*.pyc
+*.session
+session.json
+signals.db
+node_modules
+frontend/node_modules
+frontend/dist
+.venv
+*.egg-info

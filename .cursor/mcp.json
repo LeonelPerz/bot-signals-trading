@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "engram": {
+      "command": "/home/leonelperz/.local/bin/engram",
+      "args": ["mcp", "--tools=agent"]
+    }
+  }
+}

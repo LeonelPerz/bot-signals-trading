@@ -1,0 +1,4 @@
+# Engram — Memoria persistente
+
+Tienes acceso a la memoria persistente de Engram (mem_save, mem_search, mem_context).
+Guarda de forma proactiva después de trabajo relevante. Tras reinicios de contexto, llama a mem_context para recuperar el estado.

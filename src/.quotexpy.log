@@ -1,0 +1,82 @@
+[ INFO/2026-03-13 11:13:42,661] telethon.crypto.aes: libssl detected, it will be used for encryption
+[ERROR/2026-03-13 11:13:43,107] __main__: Faltan variables de entorno requeridas: TELEGRAM_API_ID, TELEGRAM_API_HASH, TELEGRAM_PHONE, TELEGRAM_SOURCE_IDS, IA_API_URL, CONFIDENCE_THRESHOLD, TRADE_AMOUNT, DEMO_ONLY, EXECUTION_ENABLED. Revisa .env.example y configura .env (no versionado).
+[ INFO/2026-03-13 11:13:51,042] telethon.crypto.aes: libssl detected, it will be used for encryption
+[ERROR/2026-03-13 11:13:51,469] __main__: Faltan variables de entorno requeridas: TELEGRAM_API_ID, TELEGRAM_API_HASH, TELEGRAM_PHONE, TELEGRAM_SOURCE_IDS, IA_API_URL, CONFIDENCE_THRESHOLD, TRADE_AMOUNT, DEMO_ONLY, EXECUTION_ENABLED. Revisa .env.example y configura .env (no versionado).
+[ INFO/2026-03-13 11:14:17,569] telethon.crypto.aes: libssl detected, it will be used for encryption
+[ INFO/2026-03-13 11:14:17,798] quotexpy.api: authenticating user
+[ INFO/2026-03-13 11:14:21,682] undetected_chromedriver.patcher: patching driver executable /home/leonelperz/.local/share/undetected_chromedriver/undetected_chromedriver
+[ERROR/2026-03-13 11:14:22,009] __main__: No se pudo conectar al broker: Chrome is not installed, did you forget?
+[ INFO/2026-03-13 11:20:05,117] telethon.crypto.aes: libssl detected, it will be used for encryption
+[ INFO/2026-03-13 11:20:05,367] quotexpy.api: authenticating user
+[ INFO/2026-03-13 11:20:08,551] undetected_chromedriver.patcher: patching driver executable /home/leonelperz/.local/share/undetected_chromedriver/undetected_chromedriver
+[ERROR/2026-03-13 11:20:10,491] __main__: No se pudo conectar al broker: Message: javascript error: Cannot set properties of undefined (setting 'value')
+  (Session info: chrome=146.0.7680.75)
+Stacktrace:
+#0 0x643dda1faaca <unknown>
+#1 0x643dd9c0bea5 <unknown>
+#2 0x643dd9c12d1b <unknown>
+#3 0x643dd9c1589b <unknown>
+#4 0x643dd9ca7ce9 <unknown>
+#5 0x643dd9ca6bc0 <unknown>
+#6 0x643dd9c520af <unknown>
+#7 0x643dd9c52e71 <unknown>
+#8 0x643dda1bf944 <unknown>
+#9 0x643dda1c2841 <unknown>
+#10 0x643dda1abfca <unknown>
+#11 0x643dda1c340e <unknown>
+#12 0x643dda192a30 <unknown>
+#13 0x643dda1e79b8 <unknown>
+#14 0x643dda1e7b88 <unknown>
+#15 0x643dda1f950e <unknown>
+#16 0x7caeb5094ac3 <unknown>
+
+[ INFO/2026-03-13 11:21:00,169] telethon.crypto.aes: libssl detected, it will be used for encryption
+[ INFO/2026-03-13 11:21:00,538] broker.sim_adapter: SimAdapter: connect (no-op)
+[ INFO/2026-03-13 11:21:00,650] telethon.network.mtprotosender: Connecting to 149.154.167.51:443/TcpFull...
+[ INFO/2026-03-13 11:21:02,979] telethon.network.mtprotosender: Connection to 149.154.167.51:443/TcpFull complete!
+[ INFO/2026-03-13 11:21:04,357] telethon.client.users: Phone migrated to 1
+[ INFO/2026-03-13 11:21:04,631] telethon.client.telegrambaseclient: Reconnecting to new data center 1
+[ INFO/2026-03-13 11:21:04,909] telethon.network.mtprotosender: Disconnecting from 149.154.167.51:443/TcpFull...
+[ INFO/2026-03-13 11:21:04,909] telethon.network.mtprotosender: Disconnection from 149.154.167.51:443/TcpFull complete!
+[ INFO/2026-03-13 11:21:04,909] telethon.network.mtprotosender: Connecting to 149.154.175.52:443/TcpFull...
+[ INFO/2026-03-13 11:21:06,804] telethon.network.mtprotosender: Connection to 149.154.175.52:443/TcpFull complete!
+[ INFO/2026-03-13 11:27:07,866] telethon.crypto.aes: libssl detected, it will be used for encryption
+[ INFO/2026-03-13 11:27:08,222] broker.sim_adapter: SimAdapter: connect (no-op)
+[ INFO/2026-03-13 11:27:08,224] telethon.network.mtprotosender: Connecting to 149.154.175.52:443/TcpFull...
+[ INFO/2026-03-13 11:27:08,384] telethon.network.mtprotosender: Connection to 149.154.175.52:443/TcpFull complete!
+[ INFO/2026-03-13 11:27:21,801] telegram.listener: Conexión Telegram activa (cuenta: +543816355654)
+[ INFO/2026-03-13 11:27:21,802] bot_signals: Conexión Telegram activa
+[ INFO/2026-03-13 11:27:21,802] __main__: Bot activo. EXECUTION_ENABLED=False DEMO_ONLY=True threshold=0.70 amount=10.00
+[ INFO/2026-03-13 11:28:08,308] bot_signals: Mensaje recibido origin_chat_id=-4878753688
+[ INFO/2026-03-13 11:28:15,746] httpx: HTTP Request: POST http://localhost:8000/classify "HTTP/1.1 200 OK"
+[ INFO/2026-03-13 11:28:15,747] bot_signals: IA: señal válida params={'asset': 'USDIDR', 'direction': 'put', 'confidence': 0.95}
+[ INFO/2026-03-13 11:28:15,747] broker.sim_adapter: would place order: asset=USDIDR direction=put expiry_seconds=300 amount=10.0 demo=True
+[ INFO/2026-03-13 11:28:15,747] bot_signals: Operación: asset=USDIDR direction=put expiry=300s amount=10.0 mode=simulated success=True error=None win=None profit=None
+[ INFO/2026-03-13 11:36:16,302] bot_signals: Mensaje recibido origin_chat_id=-1001207855022
+[ INFO/2026-03-13 11:36:21,941] httpx: HTTP Request: POST http://localhost:8000/classify "HTTP/1.1 200 OK"
+[ INFO/2026-03-13 11:36:21,944] bot_signals: IA: señal válida params={'asset': 'USDPHP', 'direction': 'put', 'confidence': 0.95}
+[ INFO/2026-03-13 11:36:21,945] broker.sim_adapter: would place order: asset=USDPHP direction=put expiry_seconds=300 amount=10.0 demo=True
+[ INFO/2026-03-13 11:36:21,945] bot_signals: Operación: asset=USDPHP direction=put expiry=300s amount=10.0 mode=simulated success=True error=None win=None profit=None
+[ INFO/2026-03-13 11:43:26,133] telethon.crypto.aes: libssl detected, it will be used for encryption
+[ INFO/2026-03-13 11:43:26,423] broker.sim_adapter: SimAdapter: connect (no-op)
+[ INFO/2026-03-13 11:43:26,426] telethon.network.mtprotosender: Connecting to 149.154.175.52:443/TcpFull...
+[ INFO/2026-03-13 11:43:26,600] telethon.network.mtprotosender: Connection to 149.154.175.52:443/TcpFull complete!
+[ INFO/2026-03-13 11:43:27,705] telegram.listener: Conexión Telegram activa (cuenta: +543816355654)
+[ INFO/2026-03-13 11:43:27,705] bot_signals: Conexión Telegram activa
+[ INFO/2026-03-13 11:43:27,705] __main__: Bot activo. EXECUTION_ENABLED=False DEMO_ONLY=True threshold=0.70 amount=10.00
+[ INFO/2026-03-13 11:44:05,126] bot_signals: Mensaje recibido origin_chat_id=-4878753688
+[ INFO/2026-03-13 11:44:11,337] httpx: HTTP Request: POST http://localhost:8000/classify "HTTP/1.1 200 OK"
+[ INFO/2026-03-13 11:44:11,338] bot_signals: IA: señal válida params={'asset': 'AUDUSD', 'direction': 'call', 'confidence': 0.95}
+[ INFO/2026-03-13 11:44:11,338] broker.sim_adapter: would place order: asset=AUDUSD direction=call expiry_seconds=300 amount=10.0 demo=True
+[ INFO/2026-03-13 11:44:11,338] bot_signals: Operación: asset=AUDUSD direction=call expiry=300s amount=10.0 mode=simulated success=True error=None win=None profit=None
+[ INFO/2026-03-13 11:46:27,766] bot_signals: Mensaje recibido origin_chat_id=-1001207855022
+[ INFO/2026-03-13 11:46:33,864] httpx: HTTP Request: POST http://localhost:8000/classify "HTTP/1.1 200 OK"
+[ INFO/2026-03-13 11:46:33,865] bot_signals: IA: señal válida params={'asset': 'USDDZD', 'direction': 'put', 'confidence': 0.95}
+[ INFO/2026-03-13 11:46:33,865] broker.sim_adapter: would place order: asset=USDDZD direction=put expiry_seconds=300 amount=10.0 demo=True
+[ INFO/2026-03-13 11:46:33,866] bot_signals: Operación: asset=USDDZD direction=put expiry=300s amount=10.0 mode=simulated success=True error=None win=None profit=None
+[ INFO/2026-03-13 11:59:28,407] bot_signals: Mensaje recibido origin_chat_id=-1001207855022
+[ INFO/2026-03-13 11:59:31,554] httpx: HTTP Request: POST http://localhost:8000/classify "HTTP/1.1 200 OK"
+[ INFO/2026-03-13 11:59:31,557] bot_signals: IA: no señal
+[ INFO/2026-03-13 12:02:28,394] bot_signals: Mensaje recibido origin_chat_id=-1001207855022
+[ INFO/2026-03-13 12:02:30,950] httpx: HTTP Request: POST http://localhost:8000/classify "HTTP/1.1 200 OK"
+[ INFO/2026-03-13 12:02:30,951] bot_signals: IA: no señal

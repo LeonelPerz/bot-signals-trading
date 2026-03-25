@@ -1,0 +1,13 @@
+.env
+*.session
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.egg-info/
+.atl/
+.venv/
+signals.db
+frontend/node_modules/
+frontend/dist/

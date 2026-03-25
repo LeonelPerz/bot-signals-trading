@@ -1,0 +1,57 @@
+services:
+  classifier:
+    build:
+      context: .
+      target: classifier
+    env_file: .env
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  bot:
+    build:
+      context: .
+      target: bot
+    env_file: .env
+    environment:
+      IA_API_URL: http://classifier:8000/classify
+      DB_PATH: /data/signals.db
+      SESSION_PATH: /data/bot_signals_session
+      # NDJSON de depuración visible en el host en ./.cursor/debug-34d988.log
+      DEBUG_NDJSON_LOG: /data/debug-session-logs/debug-34d988.log
+    volumes:
+      - bot-data:/data
+      - ./.cursor:/data/debug-session-logs
+    depends_on:
+      classifier:
+        condition: service_healthy
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      target: api
+    env_file: .env
+    environment:
+      DB_PATH: /data/signals.db
+      CORS_ORIGINS: http://localhost:5173,http://localhost:8001,http://localhost:3000
+    ports:
+      - "8001:8001"
+    volumes:
+      - bot-data:/data
+    depends_on:
+      - bot
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  bot-data:
